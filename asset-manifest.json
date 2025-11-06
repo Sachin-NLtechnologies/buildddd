@@ -1,0 +1,37 @@
+{
+  "files": {
+    "main.css": "/static/css/main.af35697b.css",
+    "main.js": "/static/js/main.8d2d2bcd.js",
+    "static/js/453.3086945a.chunk.js": "/static/js/453.3086945a.chunk.js",
+    "static/media/homeimage.png": "/static/media/homeimage.53d1296cc59e5a7630c3.png",
+    "static/media/Helmet.jpg": "/static/media/Helmet.35450cc9bf8ac248ce31.jpg",
+    "static/media/Jacket.jpg": "/static/media/Jacket.06cf3a068c2b30cfb724.jpg",
+    "static/media/Poppins-Regular.ttf": "/static/media/Poppins-Regular.35d26b781dc5fda684cc.ttf",
+    "static/media/Poppins-Bold.ttf": "/static/media/Poppins-Bold.cdb29a5d7ccf57ff05a3.ttf",
+    "static/media/Rectangle 12.png": "/static/media/Rectangle 12.5cc9ba11cb0c7150ece2.png",
+    "static/media/img4.jpg": "/static/media/img4.c14cfe0dd6d60a3f7055.jpg",
+    "static/media/Gloves.jpg": "/static/media/Gloves.8497562df391bf8a9696.jpg",
+    "static/media/img3.jpg": "/static/media/img3.59a280aa5afc887ebd5c.jpg",
+    "static/media/logo2.jpg": "/static/media/logo2.72cdd5e1ba6c6af8793d.jpg",
+    "static/media/blueBox.jpeg": "/static/media/blueBox.2bd9452bea5b54120491.jpeg",
+    "static/media/boximage.png": "/static/media/boximage.f1a0fb04bc87e3a856ed.png",
+    "static/media/img1.jpg": "/static/media/img1.09880372a6d1a39038ab.jpg",
+    "static/media/tshirt.jpg": "/static/media/tshirt.86f44bf26fff2c823e3c.jpg",
+    "static/media/img2.jpg": "/static/media/img2.e8d5d4f3bea893bfe99f.jpg",
+    "static/media/trousers.jpg": "/static/media/trousers.9b3ee396d5f7ba762150.jpg",
+    "static/media/pdf.png": "/static/media/pdf.4a4404d8d218694c3c7b.png",
+    "static/media/rectangle 1.png": "/static/media/rectangle 1.01178db5de835ffdac59.png",
+    "static/media/rectangle 3.png": "/static/media/rectangle 3.b5842be93cb69c781fd4.png",
+    "static/media/rectangle 2.png": "/static/media/rectangle 2.fb9bbdecd5756c67e031.png",
+    "static/media/rectangle 4.png": "/static/media/rectangle 4.185947adf57642d90c8b.png",
+    "static/media/logo.png": "/static/media/logo.9530cc31ae39b70162fa.png",
+    "index.html": "/index.html",
+    "main.af35697b.css.map": "/static/css/main.af35697b.css.map",
+    "main.8d2d2bcd.js.map": "/static/js/main.8d2d2bcd.js.map",
+    "453.3086945a.chunk.js.map": "/static/js/453.3086945a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.af35697b.css",
+    "static/js/main.8d2d2bcd.js"
+  ]
+}
